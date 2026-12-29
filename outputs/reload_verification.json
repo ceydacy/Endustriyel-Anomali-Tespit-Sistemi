@@ -1,0 +1,9 @@
+{
+  "test_records": 450,
+  "max_abs_reconstruction_difference": 0.0,
+  "max_abs_mse_difference": 0.0,
+  "reconstruction_equal_with_tolerance": true,
+  "scaler_output_exactly_equal": true,
+  "threshold_exactly_equal": true,
+  "predicted_labels_exactly_equal": true
+}

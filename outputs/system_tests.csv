@@ -1,0 +1,10 @@
+﻿Scenario,Input,Expected,Actual,Reconstruction_MSE,Message,Passed
+1. Normal çalışma,"{""Temperature"": 50.0, ""Vibration"": 0.8, ""Pressure"": 3.5, ""Motor_RPM"": 1400, ""Current"": 10.0, ""Working_Hours"": 12}",NORMAL,NORMAL,0.08144459873437881,,True
+2. Aşırı sıcaklık,"{""Temperature"": 120.0, ""Vibration"": 0.8, ""Pressure"": 3.5, ""Motor_RPM"": 1400, ""Current"": 10.0, ""Working_Hours"": 12}",ANOMALİ,ANOMALİ,8.666993141174316,,True
+3. Yüksek titreşim,"{""Temperature"": 50.0, ""Vibration"": 5.0, ""Pressure"": 3.5, ""Motor_RPM"": 1400, ""Current"": 10.0, ""Working_Hours"": 12}",ANOMALİ,ANOMALİ,8.708769798278809,,True
+4. Negatif motor devri,"{""Temperature"": 50.0, ""Vibration"": 0.8, ""Pressure"": 3.5, ""Motor_RPM"": -100, ""Current"": 10.0, ""Working_Hours"": 12}",HATA,HATA,,Motor_RPM negatif olamaz.,True
+5. Eksik sensör,"{""Temperature"": 50.0, ""Vibration"": 0.8, ""Motor_RPM"": 1400, ""Current"": 10.0, ""Working_Hours"": 12}",HATA,HATA,,Eksik sensör bilgisi: Pressure.,True
+6. Sayısal alanda metin,"{""Temperature"": 50.0, ""Vibration"": 0.8, ""Pressure"": 3.5, ""Motor_RPM"": 1400, ""Current"": ""yüksek"", ""Working_Hours"": 12}",HATA,HATA,,Current sayısal bir değer olmalıdır.,True
+7. Tüm sensörler sıfır,"{""Temperature"": 0, ""Vibration"": 0, ""Pressure"": 0, ""Motor_RPM"": 0, ""Current"": 0, ""Working_Hours"": 0}",HATA,HATA,,Tüm sensörler sıfır; geçersiz ölçüm paketi.,True
+"8a. Aynı sensör, arşiv A","{""Temperature"": 50.0, ""Vibration"": 0.8, ""Pressure"": 3.5, ""Motor_RPM"": 1400, ""Current"": 10.0, ""Working_Hours"": 12, ""Machine_ID"": ""M-001"", ""Maintenance_Note"": ""Normal periyodik bakım"", ""Archived_Task"": ""A-103""}",NORMAL,NORMAL,0.08144459873437881,İki makinenin MSE skoru ve tahmini aynı.,True
+"8b. Aynı sensör, arşiv B","{""Temperature"": 50.0, ""Vibration"": 0.8, ""Pressure"": 3.5, ""Motor_RPM"": 1400, ""Current"": 10.0, ""Working_Hours"": 12, ""Machine_ID"": ""M-019"", ""Maintenance_Note"": ""Eski mekanik kontrol kaydı"", ""Archived_Task"": ""A-102: Eski NLP projesi""}",NORMAL,NORMAL,0.08144459873437881,İki makinenin MSE skoru ve tahmini aynı.,True

@@ -1,0 +1,50 @@
+{
+  "python": "3.12.16",
+  "tensorflow": "2.20.0",
+  "keras": "3.16.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "joblib": "1.5.3",
+  "matplotlib": "3.10.8",
+  "seed": 42,
+  "data_shape": [
+    1650,
+    11
+  ],
+  "train_x_shape": [
+    1050,
+    6
+  ],
+  "train_y_shape": [
+    1050,
+    6
+  ],
+  "validation_x_shape": [
+    150,
+    6
+  ],
+  "validation_y_shape": [
+    150,
+    6
+  ],
+  "test_x_shape": [
+    450,
+    6
+  ],
+  "test_label_shape": [
+    450
+  ],
+  "normal_total": 1500,
+  "anomaly_total": 150,
+  "test_normal": 300,
+  "test_anomaly": 150,
+  "train_steps_per_epoch": 33,
+  "iterations_total": 1980,
+  "parameters": 6217,
+  "chosen_model": "A - MSE",
+  "system_checks_passed": 9,
+  "system_checks_total": 9,
+  "same_initial_weights": true,
+  "scaler_fit_rows": 1050
+}

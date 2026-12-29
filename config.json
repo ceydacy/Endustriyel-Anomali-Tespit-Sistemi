@@ -1,0 +1,26 @@
+{
+  "selected_model": "A - MSE",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "threshold": 0.8605633974075317,
+  "threshold_percentile": 95,
+  "selection_metric": "mean_validation_row_mse_minimum",
+  "score": "mean_squared_error_over_scaled_features",
+  "comparison": ">",
+  "scaler": "StandardScaler",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "huber_delta": 1.0,
+  "validation_common_mse": 0.3450864255428314,
+  "tensorflow_version": "2.20.0",
+  "sklearn_version": "1.8.0",
+  "keras_version": "3.16.0"
+}
