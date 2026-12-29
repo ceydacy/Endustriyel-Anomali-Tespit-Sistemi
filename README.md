@@ -115,7 +115,7 @@ Gerçek `model.summary()` çıktısı [outputs/model_summary.txt](outputs/model_
 - MAE (Mean Absolute Error): mutlak hata ortalaması; büyük hataların etkisi MSE'ye oranla daha düşüktür.
 - Huber: |e| ≤ δ iken 0,5e², |e| > δ iken δ(|e| − 0,5δ). Küçük hatalarda karesel, büyük hatalarda doğrusal davranır.
 
-8. bölümdeki tablo aynı test kümesinde ölçülen gerçek deney sonuçlarını içerir. Eğitim süresi yalnızca model.fit süresidir. Modellerin kendi eğitim/doğrulama kayıpları farklı tanımlı olduğundan bunların ham değerleri birbiri ile doğrudan karşılaştırılmaz.
+8\. bölümdeki tablo aynı test kümesinde ölçülen gerçek deney sonuçlarını içerir. Eğitim süresi yalnızca model.fit süresidir. Modellerin kendi eğitim/doğrulama kayıpları farklı tanımlı olduğundan bunların ham değerleri birbiri ile doğrudan karşılaştırılmaz.
 
 ## 7. Eşik belirleme ve anomali tespiti
 
